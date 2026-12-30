@@ -23,7 +23,7 @@
 
 1. Скачайте репозиторий (**Code → Download ZIP**).
 2. Распакуйте в папку без русских букв в пути.
-3. Установите библиотеки: `python -m pip install mss opencv-python numpy keyboard`
+3. Установите библиотеки через CMD: `python -m pip install mss opencv-python numpy keyboard`
 4. Один раз запустите `python tbh.py` для первой настройки и закройте его (F9).
 5. Запустите `start_gui.bat` и нажмите «Старт».
 
