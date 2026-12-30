@@ -1,0 +1,2 @@
+python tbh.py
+pause
