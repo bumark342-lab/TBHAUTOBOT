@@ -1,0 +1,58 @@
+{
+  "monitor": "auto",
+  "game_scale": "auto",
+  "cycle_minutes": 25,
+  "idle_before_run_min": 0,
+  "start_delay_seconds": 5,
+  "idle_asked": true,
+  "batch_asked": true,
+  "batch_mode": "on",
+  "batch_repeat": true,
+  "batch_repeat_max": 10,
+  "batch_timeout": 90,
+  "field_icon_click": true,
+  "field_check_seconds": 20,
+  "field_cooldown_min": 5,
+  "ensure_stash_items": true,
+  "max_game_errors": 5,
+  "grade_rule": 2,
+  "modes": {
+    "gear": {
+      "enabled": true,
+      "synth_up_to": "transcendent",
+      "crafts": "all"
+    },
+    "materials": {
+      "enabled": false,
+      "synth_up_to": "green",
+      "crafts": "all"
+    },
+    "accessory": {
+      "enabled": false,
+      "synth_up_to": "orange",
+      "crafts": "all"
+    },
+    "relicarium": {
+      "enabled": false,
+      "synth_up_to": "green",
+      "crafts": "all"
+    },
+    "relic": {
+      "enabled": false,
+      "synth_up_to": "green",
+      "crafts": "all"
+    }
+  },
+  "stash_tabs_limit": "auto",
+  "wait_recheck_min": 0,
+  "click_delay": 0.35,
+  "server_delay": 3.0,
+  "color_tol": 15,
+  "setup_done": true,
+  "search_seconds": 10,
+  "retry_seconds": 10,
+  "max_ui_failures": 10,
+  "grab_mouse": true,
+  "open_game": true,
+  "corrosion": true
+}

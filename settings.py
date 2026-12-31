@@ -68,6 +68,8 @@ def open_settings(root, bot):
         number("threshold", "Точность поиска кнопок (0.5-0.99)", 0.82, 0.5)
     else:
         flag("field_icon_click", "Нажимать молнию на поле боя")
+        if "corrosion" in bot.CFG:  # появилась в новой версии бота
+            flag("corrosion", "Коррозия (перед синтезом)", bot.CFG["corrosion"])
         label("Пакетный синтез")
         batch = tk.StringVar(value=cfg.get("batch_mode", "auto"))
         tk.OptionMenu(win, batch, "auto", "on", "off").grid(row=row[0], column=1, sticky="w")
